@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "source": "newsdata.io",
-  "comparedWith": "2026-11-16",
+  "comparedWith": "2026-11-23",
   "trends": [
     {
-      "id": "cycling",
-      "count": 15,
-      "previous": 4,
-      "reason": "지난주보다 뉴스가 275% 늘었어요. (4건 → 15건)"
-    },
-    {
-      "id": "walking",
-      "count": 16,
-      "previous": 12,
-      "reason": "지난주보다 뉴스가 33% 늘었어요. (12건 → 16건)"
-    },
-    {
-      "id": "basketball",
-      "count": 5,
-      "previous": 0,
-      "reason": "이번 주 생활 운동 뉴스에 새로 등장했어요. (약 5건)"
+      "id": "hiking",
+      "count": 14,
+      "previous": 2,
+      "reason": "지난주보다 뉴스가 600% 늘었어요. (2건 → 14건)"
     },
     {
       "id": "running",
-      "count": 14,
-      "previous": 23,
-      "reason": "최근 생활 운동 뉴스 약 14건에 등장했어요."
+      "count": 18,
+      "previous": 14,
+      "reason": "지난주보다 뉴스가 29% 늘었어요. (14건 → 18건)"
     },
     {
-      "id": "yoga",
+      "id": "walking",
+      "count": 13,
+      "previous": 16,
+      "reason": "최근 생활 운동 뉴스 약 13건에 등장했어요."
+    },
+    {
+      "id": "swimming",
+      "count": 8,
+      "previous": 6,
+      "reason": "지난주보다 뉴스가 33% 늘었어요. (6건 → 8건)"
+    },
+    {
+      "id": "pilates",
       "count": 5,
-      "previous": 1,
-      "reason": "지난주보다 뉴스가 400% 늘었어요. (1건 → 5건)"
+      "previous": 5,
+      "reason": "최근 생활 운동 뉴스 약 5건에 등장했어요."
     }
   ]
 }
