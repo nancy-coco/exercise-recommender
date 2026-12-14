@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "source": "newsdata.io",
-  "comparedWith": "2026-11-30",
+  "comparedWith": "2026-12-07",
   "trends": [
     {
-      "id": "badminton",
-      "count": 19,
-      "previous": 3,
-      "reason": "지난주보다 뉴스가 533% 늘었어요. (3건 → 19건)"
-    },
-    {
-      "id": "cycling",
-      "count": 13,
-      "previous": 5,
-      "reason": "지난주보다 뉴스가 160% 늘었어요. (5건 → 13건)"
+      "id": "walking",
+      "count": 18,
+      "previous": 7,
+      "reason": "지난주보다 뉴스가 157% 늘었어요. (7건 → 18건)"
     },
     {
       "id": "boxing",
-      "count": 5,
-      "previous": 0,
-      "reason": "이번 주 생활 운동 뉴스에 새로 등장했어요. (약 5건)"
+      "count": 14,
+      "previous": 5,
+      "reason": "지난주보다 뉴스가 180% 늘었어요. (5건 → 14건)"
     },
     {
       "id": "running",
-      "count": 11,
-      "previous": 18,
-      "reason": "최근 생활 운동 뉴스 약 11건에 등장했어요."
+      "count": 17,
+      "previous": 11,
+      "reason": "지난주보다 뉴스가 55% 늘었어요. (11건 → 17건)"
     },
     {
-      "id": "table-tennis",
-      "count": 4,
-      "previous": 0,
-      "reason": "이번 주 생활 운동 뉴스에 새로 등장했어요. (약 4건)"
+      "id": "tennis",
+      "count": 9,
+      "previous": 1,
+      "reason": "지난주보다 뉴스가 800% 늘었어요. (1건 → 9건)"
+    },
+    {
+      "id": "swimming",
+      "count": 10,
+      "previous": 7,
+      "reason": "지난주보다 뉴스가 43% 늘었어요. (7건 → 10건)"
     }
   ]
 }
